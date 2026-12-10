@@ -32,3 +32,8 @@ require("binds.multimedia")
 require("rules.applications")
 require("rules.general")
 
+hl.config({
+    cursor = {
+        no_hardware_cursors = 1,
+    },
+})

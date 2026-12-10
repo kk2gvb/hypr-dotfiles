@@ -2,18 +2,18 @@
 --       Правила для приложений         --
 --======================================--
 
--- Nautilus
-hl.window_rule({
-    name = "nautilus-float",
-
-    match = {
-        class = "^org\\.gnome\\.Nautilus$",
-    },
-
-    float = true,
-    size = "50% 50%",
-    center = true,
-})
+-- -- Nautilus
+-- hl.window_rule({
+--     name = "nautilus-float",
+--
+--     match = {
+--         class = "^org\\.gnome\\.Nautilus$",
+--     },
+--
+--     float = true,
+--     size = "50% 50%",
+--     center = true,
+-- })
 
 -- Bluetooth
 -- Uncomment this block if the computer
@@ -48,15 +48,14 @@ hl.window_rule({
 })
 
 
--- Throne
+-- Happ 
 hl.window_rule({
-    name = "throne-workspace",
+    name = "Happ-workspace",
 
     match = {
-        class = "Throne",
+        class = "Happ",
     },
-
-    workspace = "10 silent",
+    workspace = "10",
 })
 
 
@@ -84,17 +83,18 @@ hl.window_rule({
 })
 
 
--- Throne
+-- spotify
 hl.window_rule({
-    name = "yandex-music-workspace",
+    name = "spotify-workspace",
 
     match = {
-        class = "yandex-music",
+        class = "spotify",
     },
 
-    workspace = "10 silent",
+    workspace = "10",
 })
 
+-- Discord
 hl.window_rule({
     name = "discord-workspace",
 
@@ -102,5 +102,5 @@ hl.window_rule({
         class = "discord"
     },
 
-    workspace = "4 silent",
+    workspace = "4",
 })
