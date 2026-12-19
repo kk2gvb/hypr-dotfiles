@@ -99,7 +99,7 @@ hl.window_rule({
   name = "easyeffects-workspace",
 
   match = {
-    class = org.kde.easyeffects
+    class = "org.kde.easyeffects",
   },
 
   workspace = "9",
