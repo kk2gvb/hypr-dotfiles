@@ -48,7 +48,7 @@ hl.window_rule({
 })
 
 
--- Happ 
+-- Happ
 hl.window_rule({
     name = "Happ-workspace",
 
@@ -83,16 +83,28 @@ hl.window_rule({
 })
 
 
--- spotify
+-- strawberry
 hl.window_rule({
-    name = "spotify-workspace",
+    name = "strawberry-workspace",
 
     match = {
-        class = "spotify",
+        class = "org.strawberrymusicplayer.strawberry",
     },
 
-    workspace = "10",
+    workspace = "9",
 })
+
+-- EasyEffects
+hl.window_rule({
+  name = "easyeffects-workspace",
+
+  match = {
+    class = org.kde.easyeffects
+  },
+
+  workspace = "9",
+})
+
 
 -- Discord
 hl.window_rule({
