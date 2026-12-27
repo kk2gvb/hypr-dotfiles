@@ -1,6 +1,13 @@
 hl.monitor({
-    output = "HDMI-A-1",
+    output = "",
     mode = "preferred",
-    position = "auto-right",
-    scale = 1.0,
+    position = "auto",
+    scale = "auto",
+})
+
+hl.monitor({
+    output = "",
+    mode = "preferred",
+    position = "auto",
+    scale = "auto",
 })
